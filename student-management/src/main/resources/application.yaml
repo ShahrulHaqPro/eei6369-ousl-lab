@@ -1,3 +1,33 @@
+server:
+  port: 8080
+
 spring:
   application:
     name: student-management
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/ousl_db}
+    username: ${DB_USER:postgres}
+    password: ${DB_PASS}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      # Suitable for the initial local lab development stage.
+      # Review and change to 'validate' for the AWS deployment stage.
+      ddl-auto: update
+    open-in-view: false
+    show-sql: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+info:
+  app:
+    name: Student Management REST API
+    description: EEI6369 AWS Cloud Architecture and DevSecOps Lab
+    version: 0.0.1-SNAPSHOT

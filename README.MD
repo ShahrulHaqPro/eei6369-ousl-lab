@@ -3,12 +3,12 @@
 ## Project Overview
 
 Student Management REST API developed using
-Java 21 and Spring Boot 4.1.3.
+Java 21 and Spring Boot 4.2.0.
 
 ## Technology Stack
 
 - Java 21
-- Spring Boot 4.1.3
+- Spring Boot 4.2.0
 - Maven
 - PostgreSQL
 - Docker
