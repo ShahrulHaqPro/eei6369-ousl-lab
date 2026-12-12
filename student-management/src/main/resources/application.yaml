@@ -7,7 +7,7 @@ spring:
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/ousl_db}
     username: ${DB_USER:postgres}
-    password: ${DB_PASS}
+    password: ${DB_PASS:shah14210}
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
